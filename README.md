@@ -1,8 +1,8 @@
 # Friday 4 December 2026 — the world in one image
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/news-image-20261204)
-[![owner](https://img.shields.io/badge/owner-faridamaharini--cell-green)](https://github.com/faridamaharini-cell)
-[![repo](https://img.shields.io/badge/repo-makefun--news--image--20261204-orange)](https://github.com/faridamaharini-cell/makefun-news-image-20261204)
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/faridamaharini-cell/makefun-news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/faridamaharini-cell/makefun-news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 Entry for [news-image-20261204](https://make.fun/bounty/news-image-20261204):
 sum up Friday 4 December 2026's world news in a single 1024×1024 image.
